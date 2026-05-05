@@ -1,0 +1,7 @@
+{
+    "name": "Aziz",
+    "age": 17,
+    "city": "Tashkent",
+    "skills": ["Python", "PUBG", "AI"],
+    "is_student": true
+}

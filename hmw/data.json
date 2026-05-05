@@ -1,0 +1,14 @@
+{
+    "ism": "Nurjahon",
+    "yosh": 17,
+    "talaba": true,
+    "sevimli_mevalar": [
+        "olma",
+        "anor",
+        "banan"
+    ],
+    "ballar": {
+        "matematika": 95,
+        "fizika": 88
+    }
+}

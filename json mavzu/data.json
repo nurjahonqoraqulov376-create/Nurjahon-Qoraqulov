@@ -1,0 +1,17 @@
+[
+    {
+        "username": "admin",
+        "password": "12345",
+        "is_active": true
+    },
+    {
+        "username": "aziz",
+        "password": "******",
+        "is_active": true
+    },
+    {
+        "username": "john doe",
+        "password": "johndoe123",
+        "is_active": false
+    }
+]
